@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+  <title>Anime Frontend Project</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ICONS -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- LOADER -->
+
+  <div class="loader" id="loader">
+
+    <div class="loader-circle"></div>
+
+    <h2>Loading Anime World...</h2>
+
+  </div>
+
+  <!-- BACKGROUND -->
+
+  <div class="bg pink"></div>
+  <div class="bg blue"></div>
+
+  <!-- NAVBAR -->
+
+  <nav>
+
+    <h1>Chiya Creation</h1>
+
+    <button id="themeToggle">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <div class="left">
+
+      <h1>
+        Enter The Anime Universe ✨
+      </h1>
+
+      <p>
+        Beautiful anime inspired frontend
+        project with popup modal, animations,
+        glassmorphism and dark mode.
+      </p>
+
+      <div class="buttons">
+
+        <button id="openModal">
+          Open Modal
+        </button>
+
+        <button class="outline">
+          Explore
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="right">
+
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png"
+        alt="anime">
+
+    </div>
+
+  </section>
+
+  <!-- FEATURES -->
+
+  <section class="features">
+
+    <div class="card">
+      <i class="fa-solid fa-wand-magic-sparkles"></i>
+      <h3>Smooth Animation</h3>
+      <p>Modern frontend transitions.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-layer-group"></i>
+      <h3>Glassmorphism</h3>
+      <p>Modern blurred UI effects.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-heart"></i>
+      <h3>Anime Theme</h3>
+      <p>Unique anime inspired design.</p>
+    </div>
+
+  </section>
+
+  <!-- MODAL -->
+
+  <div class="overlay" id="overlay">
+
+    <div class="modal">
+
+      <span class="close" id="closeModal">
+        ×
+      </span>
+
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png"
+        class="modal-img"
+        alt="anime">
+
+      <h2>Welcome Senpai 💖</h2>
+
+      <p>
+        Fill your details to continue
+      </p>
+
+      <form id="animeForm">
+
+        <input
+          type="text"
+          placeholder="Your Name"
+          required>
+
+        <input
+          type="email"
+          placeholder="Your Email"
+          required>
+
+        <textarea
+          rows="4"
+          placeholder="Your Message"></textarea>
+
+        <button type="submit">
+          Continue
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <!-- SUCCESS TOAST -->
+
+  <div class="toast" id="toast">
+    Message Sent Successfully ✨
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
